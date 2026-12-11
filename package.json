@@ -1,0 +1,23 @@
+{
+  "name": "loadforge",
+  "version": "1.0.0",
+  "description": "O LoadForge será um laboratório de infraestrutura no qual vamos criar múltiplas instâncias de uma API Node.js, distribuir requisições entre elas e simular situações reais de produção.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eu-waliston/LoadForge.git"
+  },
+  "keywords": [],
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/eu-waliston/LoadForge/issues"
+  },
+  "homepage": "https://github.com/eu-waliston/LoadForge#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
